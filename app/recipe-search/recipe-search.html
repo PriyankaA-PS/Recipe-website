@@ -1,0 +1,18 @@
+<mat-card class="card">
+    <h2>Search recipe</h2>
+<form (ngSubmit) = "search()" class="search-form">
+    <mat-form-field appearance="outline" class="full-width">
+        <input matInput [(ngModel)]="keyword" name="search">
+    </mat-form-field>
+
+    <button mat-raised-button  color="primary" type="submit">
+        Search
+    </button>
+    </form>
+
+    <mat-list>
+        <mat-list-item *ngFor = "let recipe of results">
+            {{recipe.name}}
+        </mat-list-item>
+    </mat-list>
+</mat-card>

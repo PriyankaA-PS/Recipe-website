@@ -1,0 +1,42 @@
+.card{
+    padding: 20px;
+}
+.title{
+    margin-bottom: 10px;
+}
+
+.no-padding{
+    padding: 0 !important;
+}
+.list-item {
+    padding-left: 0px !important;
+  border-bottom: 1px solid #eee;
+}
+
+.item-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.name {
+  font-weight: 500;
+}
+
+.type {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  text-transform: uppercase;
+}
+
+/* color coding */
+.veg {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.nonveg {
+  background-color: #ffebee;
+  color: #c62828;
+} 

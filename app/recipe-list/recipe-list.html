@@ -1,0 +1,36 @@
+<mat-card class="card">
+    
+  <h2 class="title">All Recipes</h2>
+
+  <mat-list class="no-padding">
+    <mat-list-item *ngFor="let recipe of recipes" class="list-item">
+      <div class="item-content">
+        <span class="name">{{ recipe.name }} </span>
+        <span 
+          class="type" 
+          [ngClass]="{
+            'veg': recipe.type === 'veg',
+            'nonveg': recipe.type === 'non-veg'
+          }">
+          {{ recipe.type }}
+        </span>
+
+        <!-- meaning -->
+        <!-- <span 
+  class="type"
+  [class.veg]="recipe.type === 'veg'"
+  [class.nonveg]="recipe.type === 'non-veg'"> -->
+
+      </div>
+    </mat-list-item>
+  </mat-list>
+  
+</mat-card>
+
+
+<!-- [ngClass] = - apply CSS class dynamically -->
+ <!-- [ngClass] = "{
+    'class-name' : condition
+ }" -->
+ <!--OR-->
+ <!-- [ngClass] ="{ condition }" -->
